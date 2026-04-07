@@ -50,3 +50,5 @@ avm-traders-interiors/
 ### 1. Clone the repository
 ```bash
 git clone https://github.com/your-username/avm-traders-interiors.git
+
+### 2. Navigate to project folder
