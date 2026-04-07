@@ -1,20 +1,52 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🏠 AVM Traders & Interiors Website
 
-# Run and deploy your AI Studio app
+## 📌 Overview
+This project is a modern, responsive business website developed for **AVM Traders & Interiors**.  
+It showcases interior design services and trading solutions with a clean and professional user interface.
 
-This contains everything you need to run your app locally.
+The goal of this website is to create a strong online presence and attract potential clients.
 
-View your app in AI Studio: https://ai.studio/apps/32dc098d-84c6-4335-befb-c3d5071c9586
+---
 
-## Run Locally
+## 🌐 Live Demo
+🔗 https://avm-traders-interiors-seven.vercel.app/
 
-**Prerequisites:**  Node.js
+---
 
+## 🚀 Features
+- Fully responsive design (Mobile, Tablet, Desktop)
+- Clean and modern UI/UX
+- Services showcase (Interior Design & Trading)
+- Project/portfolio section
+- Contact form functionality
+- Optimized performance and fast loading
+- Deployed using Vercel
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## 🛠️ Tech Stack
+- HTML5
+- CSS3
+- JavaScript
+- Vercel (Deployment)
+
+---
+
+## 📁 Project Structure
+avm-traders-interiors/
+│── public/
+│── src/
+│ ├── components/
+│ ├── assets/
+│ ├── pages/
+│ └── styles/
+│── index.html
+│── package.json
+│── README.md
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/your-username/avm-traders-interiors.git
