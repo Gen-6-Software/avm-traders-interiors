@@ -1,4 +1,4 @@
-<img width="1919" height="970" alt="image" src="https://github.com/user-attachments/assets/2bf8cf79-1917-4cb7-bc56-17d0c87d6be6" /># 🏠 AVM Traders & Interiors Website
+# 🏠 AVM Traders & Interiors Website
 
 ## 📌 Overview
 This project is a modern, responsive business website developed for **AVM Traders & Interiors**.  
